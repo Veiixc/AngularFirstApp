@@ -1,0 +1,15 @@
+<div class="opclass" [ngClass]="{ snapped : userHasSnap}">
+    <h2>{{facesnap.title}}</h2>
+    <!-- @if (facesnap.location){
+        <p> localisation : {{facesnap.location}} </p>
+    } angular 17 ou + -->
+    <p *ngIf="facesnap.location">localisation : {{facesnap.location}} </p>
+    <ng-template #elseBlock> localisation non spécifié</ng-template>
+    <img [src]="facesnap.imageUrl">
+    <p>{{facesnap.description}}</p>
+    <p>app créée le {{facesnap.createDate}}</p>
+    <p>
+        <button (click)="onSnap()">{{snapBoutton}}</button>
+        <span [ngStyle]="{ color : 'rgb(0,'+facesnap.snaps+',0 )'}">👍 {{facesnap.snaps}}</span>
+    </p>
+</div>

@@ -1,0 +1,14 @@
+.active {
+  color: green;
+  font-weight: bold;
+}
+
+.disabled {
+  color: gray;
+  text-decoration: line-through;
+}
+
+.admin::after {
+  content: ' (admin)';
+  color: blue;
+}
